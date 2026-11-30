@@ -1,0 +1,17 @@
+{
+  "name": "Quran – Hindi, Urdu, Arabic, English & Bangla",
+  "short_name": "Quran",
+  "description": "Complete Holy Quran in five scripts on 15-line Mushaf pages. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#00261b",
+  "theme_color": "#00261b",
+  "categories": ["books", "education", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
